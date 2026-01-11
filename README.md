@@ -19,11 +19,12 @@ This project implements a real-time computer vision system that combines color s
 
 ## Project Structure
 
+```bash
 .
 ├── assets
-    └── ...
+└── ...
 ├── template
-    └── ...
+└── ...
 ├── data
 │   └── calibration
 │       ├── 001.jpg
@@ -45,7 +46,7 @@ This project implements a real-time computer vision system that combines color s
 ├── Lab_Project.pdf
 ├── Vision.drawio
 └── README.md
-
+```
 ---
 
 
@@ -89,11 +90,3 @@ Run the application:
 python main.py
 
 Press q or ESC to exit.
-
----
-
-<h2 align="center" style="margin-bottom: 0px;">Here we go: Lab Project!</h2>
-<p align="center">
-  <img src="https://i.giphy.com/media/3orif60PUpLFuG4Sru/giphy.gif" width="300" style="margin-bottom: 0px;" />
-</p>
-<h3 align="center" style="margin-top: 0px;">Hint: Don't be like Homer</h3>
