@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36" version="29.2.9">
+  <diagram name="Página-1" id="SfdoWvQ5pYx6XaME-CLG">
+    <mxGraphModel dx="2326" dy="701" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="Calibración" vertex="1">
+          <mxGeometry height="60" width="200" x="700" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cam" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="Entrada de vídeo&#xa;(Cámara)" vertex="1">
+          <mxGeometry height="60" width="180" x="-20" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="sec" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;dashed=1;container=1;verticalAlign=top;" value="&lt;div style=&quot;line-height: 150%;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;Sistema de seguridad&lt;/div&gt;" vertex="1">
+          <mxGeometry height="360" width="420" x="200" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="dec" parent="sec" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;verticalAlign=top;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;Decodificador de secuencias&lt;div&gt;(Secuencia de 4 patrones)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="216" width="372" x="24" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="det" parent="sec" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="Detector de patrones&lt;div&gt;(Color + forma)&lt;/div&gt;&lt;div&gt;&lt;div&gt;(Patrones: t&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;riángulo verde, c&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;uadrado rojo, r&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;ectángulo amarillo y c&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;írculo azul)&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="76" width="282" x="68" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="sys" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;dashed=1;container=1;verticalAlign=top;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;Sistema propuesto" vertex="1">
+          <mxGeometry height="200" width="300" x="650" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="Nh9WPMqLegMO-VX0uLFo-2" edge="1" parent="sys" source="trk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="amp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="trk" parent="sys" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="Tracker&lt;div&gt;(Seguimiento de mano (Camhift))&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="220" x="40" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="amp" parent="sys" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="Ampliaciones&lt;div&gt;(Código Morse a partir del movimiento)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="220" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="out" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="Salida de vídeo" vertex="1">
+          <mxGeometry height="60" width="200" x="700" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="cam" style="endArrow=block;strokeWidth=2;" target="sec">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="sec" style="endArrow=block;strokeWidth=2;" target="sys">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="sys" style="endArrow=block;strokeWidth=2;" target="out">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="cal" style="dashed=1;endArrow=block;strokeWidth=2;" target="sys">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
