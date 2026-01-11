@@ -6,6 +6,13 @@
   </picture>
 </a>
 
+**Authors**  
+- Pablo Roiz de la Parra Fernández
+- Pelayo Márquez Wehmeyer
+
+
+---
+
 **Welcome to the Lab Project of Computer *Vision I* at Comillas ICAI**.  
 This repository contains the final project developed for the course, focused on real-time color and shape detection, visual security, and hand tracking using OpenCV.
 
